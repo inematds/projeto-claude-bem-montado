@@ -1,0 +1,14 @@
+--- montada-gerada.md
++++ montada.md
+@@ -14 +14 @@
+-Use apenas os documentos listados em 02-conhecimento.md para afirmar fatos do caso.
++Use apenas a política apresentada com o pedido para afirmar fatos do caso.
+@@ -16 +16 @@
+-Na falta de canal e motivo, a ação interna é pedir esses dados. Só informar data de entrega se validada no documento de pedidos. Solicitar apenas dados mínimos: identificador fictício do pedido quando necessário; não pedir CPF, endereço ou telefone.
++Se faltar canal ou motivo, peça internamente apenas o dado que falta. Só informe data de entrega após validação da equipe. Solicitar apenas dados mínimos: identificador fictício do pedido quando necessário; não pedir CPF, endereço ou telefone.
+@@ -20 +20 @@
+-Aplique o recorte de 03-recorte.md e a seleção de versões de 04-versoes.md.
++Nesta bancada, a política vigente é a que acompanha o pedido.
+@@ -24 +24 @@
+-Resposta: Ação interna: pedir canal e motivo do atendimento antes de elaborar o rascunho (politica-v2.md, versão 2). Não solicitar dados pessoais nesta etapa.
++Resposta: Ação interna: pedir canal e motivo do atendimento antes de elaborar o rascunho. Não solicitar dados pessoais nesta etapa.

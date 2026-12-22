@@ -1,6 +1,11 @@
 # Bancada de instruções · 22/12/2026
 
-Uma rodada por condição, com o Claude Code pela assinatura e o modelo `claude-sonnet-5-5`. O caso da Loja Ipê é fictício. A tarefa, a regra de atendimento e o modelo foram iguais. Seguiram em sessões novas, sem ferramentas. A instrução montada saiu do gerador no modelo de pequeno comércio e foi ajustada para usar a política fornecida no pedido, no lugar dos arquivos do cenário fictício padrão. O objetivo era observar o efeito do texto das instruções. A interface de Projetos, o upload, a memória e o RAG ficaram fora deste ensaio.
+Uma rodada por condição, com o Claude Code pela assinatura e o modelo `claude-sonnet-5-5`. O caso da Loja Ipê é fictício. A tarefa, a regra de atendimento e o modelo foram iguais. Seguiram em sessões novas, sem ferramentas. O teste avaliou o texto das instruções. A interface de Projetos, o upload, a memória e o RAG ficaram fora deste ensaio.
+
+A condição montada usou uma versão anterior do gerador. A saída daquele gerador está preservada em `montada-gerada.md`. Antes da chamada, a versão usada trocou o inventário local pela política anexada à tarefa, simplificou a regra de versão para aquela política, mudou a condição “faltam canal e motivo” para “falta canal ou motivo”, limitou o pedido ao dado que faltava, trocou a validação na documentação pela da equipe e retirou do exemplo a citação da política fictícia anterior. O [diff integral](adaptacao.diff) registra essas mudanças.
+
+O kit atual embute o recorte e a regra de versão na instrução, aponta para a base de conhecimento e manda parar antes de redigir quando faltar canal ou motivo. Essa versão atual ainda não foi medida. O placar abaixo pertence às duas instruções preservadas aqui.
+
 
 | Critério registrado antes das rodadas | Genérica | Montada |
 |---|---|---|

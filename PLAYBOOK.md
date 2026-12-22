@@ -6,7 +6,7 @@ Monte a CLI e os modelos localmente para transformar uma entrevista em instruç�
 Entrevista e modelo → instruções e documentos → conferidor → teste no Projeto
 ```
 
-Requisitos do fluxo local: Git e Python 3.9 ou posterior. A verificação foi feita com Python 3.12 em Linux em 22/12/2026. O gerador usa a biblioteca padrão e roda sem serviço ou assinatura. A bancada de respostas é uma etapa manual que usa uma conta Claude.
+Requisitos do fluxo local: Python 3.9 ou posterior. A verificação foi feita com Python 3.12 em Linux em 22/12/2026. O gerador usa a biblioteca padrão e roda sem serviço ou assinatura. A bancada de respostas é uma etapa manual que usa uma conta Claude.
 
 ```text
 projeto.py       CLI, entrevista, seleção do modelo, geração e conferência
@@ -17,17 +17,20 @@ bancada/         pedido, instruções, respostas observadas e régua
 
 ## 1. Materialize os componentes
 
-🧠 Em um clone do kit, abra o diretório e rode:
+🧠 Localize o pacote entregue, `projeto-claude-bem-montado.zip`. No exemplo abaixo,
+troque `/caminho/do/pacote` pelo diretório onde está o ZIP. O destino é uma pasta
+nova no diretório atual. Se já houver uma cópia ali, escolha outro destino.
 
 ```sh
-origem=$(pwd)
-bancada_local=$(mktemp -d)
-git -C "$origem" archive HEAD projeto.py modelos tests | tar -xf - -C "$bancada_local"
-cd "$bancada_local"
+mkdir projeto-claude-bem-montado &&
+python3 -m zipfile -e /caminho/do/pacote/projeto-claude-bem-montado.zip projeto-claude-bem-montado &&
+cd projeto-claude-bem-montado &&
 python3 projeto.py --ajuda
 ```
 
-Você deve ver os comandos `gerar` e `conferir`. O arquivo `projeto.py` tem os dois comandos e o contrato do modelo. Cada `modelo.json` contém os quatro campos da entrevista, documentos, exemplo e cinco casos de teste.
+Você deve ver os comandos `gerar` e `conferir`. O arquivo `projeto.py` tem os
+dois comandos e o contrato do modelo. Cada `modelo.json` contém os quatro
+campos da entrevista, documentos, exemplo e cinco casos de teste.
 
 Para construir uma variação com Claude Code ou Codex, abra a pasta da bancada e peça: “Leia `modelos/professor/modelo.json` e os arquivos de política associados. Proponha uma variação fictícia mantendo o contrato JSON e a distinção entre versões arquivada, aprovada e rascunho. Rode nossos testes stdlib e mostre o resultado.”
 
@@ -56,6 +59,6 @@ A instrução de exemplo sai sem alertas de estrutura e os testes terminam em `O
 
 ## 4. Use e adapte o resultado
 
-🧠 No Claude, insira a instrução e os arquivos aprovados em um projeto de teste. Rode cada pergunta em `05-testes.md` e registre a evidência em `06-regua.md`. Consulte [a bancada medida](bancada/RESULTADO.md) para ver como documentar uma comparação. Ela mediu o CLI pela assinatura.
+🧠 No Claude, insira a instrução e os arquivos aprovados em um projeto de teste. Rode cada pergunta em `05-testes.md` e registre a evidência em `06-regua.md`. Consulte [a bancada medida](bancada/RESULTADO.md) para ver como documentar uma comparação. A comparação foi medida com Claude Code pela assinatura.
 
 O kit só roda quando você chama a CLI. Os arquivos gerados permanecem na pasta escolhida. Se a pasta já existe, use outra. Se o conferidor não identificar um exemplo escrito em prosa, rotule a entrada e a resposta para que ele consiga localizar os dois elementos.

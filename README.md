@@ -4,15 +4,30 @@ Python 3.9 ou superior, somente biblioteca padrão. O gerador e o conferidor rod
 
 [Construir do zero](PLAYBOOK.md) · [Bancada de 22/12/2026](bancada/RESULTADO.md)
 
+## Obter o kit local
+
+Abra o terminal na pasta em que recebeu o arquivo `projeto-claude-bem-montado.zip`.
+O ZIP contém o código, os modelos, o playbook e os testes. Em Linux, extraia e abra
+o kit com estes comandos:
+
+```sh
+python3 -m zipfile -e projeto-claude-bem-montado.zip projeto-claude-bem-montado
+cd projeto-claude-bem-montado
+python3 projeto.py --ajuda
+```
+
+A ajuda deve mostrar os comandos `gerar` e `conferir`. Se você recebeu a pasta
+já extraída, abra o terminal nela e rode só o comando de ajuda.
+
 ## O processo, do início ao fim
 
-1. 🧠 Sessão com o Nei: consulte `python3 projeto.py --ajuda` e escolha professor, pequeno comércio ou criador de conteúdo.
+1. 🧠 Você: consulte `python3 projeto.py --ajuda` e escolha professor, pequeno comércio ou criador de conteúdo.
 2. ⚙️ Script: execute `python3 projeto.py gerar --saida saidas/primeiro`. Digite o identificador do modelo (`professor`, `pequeno-comercio`, `criador-conteudo`) e responda profissão, tarefa recorrente, tom e nunca fazer. Enter aceita a sugestão mostrada; nenhum campo pode ficar vazio. Para colagem de várias linhas, digite `::`, cole e encerre com uma linha `.`. EOF antes do término cancela com erro.
-3. 🧠 Sessão com o Nei: revise os arquivos gerados com `cat saidas/primeiro/01-instrucoes.md` e `cat saidas/primeiro/02-conhecimento.md`. Edite os documentos fictícios e mantenha inventário, exemplo e testes coerentes com a tarefa.
+3. 🧠 Você: revise os arquivos gerados com `cat saidas/primeiro/01-instrucoes.md` e `cat saidas/primeiro/02-conhecimento.md`. Edite os documentos fictícios e mantenha inventário, exemplo e testes coerentes com a tarefa.
 4. ⚙️ Script: execute `python3 projeto.py conferir saidas/primeiro/01-instrucoes.md --limiar-editorial 6000`.
 5. ⚙️ Script: verifique o kit com `python3 -m unittest discover -s tests -v`. Inclui testes unitários e subprocessos reais da CLI, sem IA.
-6. 🧠 Sessão com o Nei: cole o conteúdo de `01-instrucoes.md` nas instruções do seu Projeto no Claude e suba os arquivos aprovados de `conhecimento/`. O inventário e a régua são para sua revisão local.
-7. 🧠 Sessão com o Nei: consulte `cat saidas/primeiro/05-testes.md` e `cat saidas/primeiro/06-regua.md`. Rode os casos em um projeto de teste e anote o que observou. Use a cópia arquivada e o rascunho apenas no exercício de conflito, fora do projeto de trabalho.
+6. 🧠 Você: cole o conteúdo de `01-instrucoes.md` nas instruções do seu Projeto no Claude e suba os arquivos aprovados de `conhecimento/`. O inventário e a régua são para sua revisão local.
+7. 🧠 Você: consulte `cat saidas/primeiro/05-testes.md` e `cat saidas/primeiro/06-regua.md`. Rode os casos em um projeto de teste e anote o que observou. Use a cópia arquivada e o rascunho apenas no exercício de conflito, fora do projeto de trabalho.
 
 ## Execução reproduzível
 
