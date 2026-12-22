@@ -1,0 +1,1 @@
+| 2026-12-22 | Playbook exigia clone e bancada não identificava a versão medida nem todos os ajustes | extrair o ZIP em pasta vazia, preservar a instrução da rodada e publicar o diff das adaptações no relatório local | prompt |
