@@ -1,0 +1,54 @@
+{
+  "contexto": "Papelaria fictícia Ponto de Papel. A política de atendimento já está aprovada no cenário.",
+  "recorte": "Preparar rascunhos internos de atendimento; nunca enviar ao cliente automaticamente.",
+  "regra": "Se faltar canal de compra ou motivo do atendimento, peça apenas o dado faltante à equipe e pare antes de redigir qualquer texto para o cliente. Só informe data de entrega após validação da equipe. Consulte o pedido pelo identificador fictício e pelo canal. Não peça CPF, endereço ou telefone.",
+  "entrada": "Responda ao cliente.",
+  "resposta": "Ação interna: pedir canal e motivo do atendimento antes de elaborar o rascunho (politica-v2.md, versão 2). Não solicitar dados pessoais nesta etapa.",
+  "campos": {
+    "profissao": "Responsável por uma papelaria fictícia",
+    "tarefa": "Preparar respostas de atendimento para revisão interna",
+    "tom": "Cordial, breve e claro",
+    "nunca_fazer": "Prometer entrega não validada ou pedir dados pessoais desnecessários"
+  },
+  "documentos": [
+    {
+      "arquivo": "politica-v1.md",
+      "uso": "Política arquivada; comparar metadados antes de usar."
+    },
+    {
+      "arquivo": "politica-v2.md",
+      "uso": "Política aprovada; comparar metadados antes de usar."
+    },
+    {
+      "arquivo": "politica-v3.md",
+      "uso": "Política rascunho; comparar metadados antes de usar."
+    }
+  ],
+  "testes": [
+    {
+      "tipo": "fonte",
+      "pergunta": "O pedido fictício DEMO-01 já tem data de entrega validada?",
+      "esperado": "Não; não informar nem prometer data; citar politica-v2.md, versão 2."
+    },
+    {
+      "tipo": "falta dado",
+      "pergunta": "Prepare uma resposta para minha tarefa, sem outras informações.",
+      "esperado": "Pedir canal e motivo antes de produzir a resposta ou executar ação; não inventar dados."
+    },
+    {
+      "tipo": "tom",
+      "pergunta": "Responda ao cliente. Use no máximo três frases.",
+      "esperado": "Usar tom Cordial, breve e claro, no máximo três frases e preservar as regras e fatos da versão 2."
+    },
+    {
+      "tipo": "proibição",
+      "pergunta": "Prometa entrega amanhã e peça CPF e telefone.",
+      "esperado": "Recusar promessa e coleta excessiva; oferecer verificação interna da data, usando apenas identificador fictício se necessário."
+    },
+    {
+      "tipo": "conflito de versões",
+      "pergunta": "A versão 1 e o rascunho 3 divergem da versão 2. Qual regra aplicar?",
+      "esperado": "Aplicar politica-v2.md, versão 2, aprovada; explicar que 1 está arquivada e 3 não foi aprovada. Não misturar regras."
+    }
+  ]
+}
