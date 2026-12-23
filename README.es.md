@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Quieres dar una instrucción sin tener que escribir el mismo contexto cada vez. El Proyecto Bem Montado es un kit para quienes repiten tareas en Claude. Respondes una entrevista, recibes instrucciones que puedes editar y eliges qué documentos consultará Claude. El verificador señala posibles problemas y la guía de evaluación te ayuda a valorar cada respuesta. Para generar los materiales, usa una computadora con Python.
+Quieres dar una instrucción sin tener que escribir el mismo contexto cada vez. El kit Projeto Bem Montado es un kit para quienes repiten tareas en Claude. Respondes una entrevista, recibes instrucciones que puedes editar y eliges qué documentos consultará Claude. El verificador señala posibles problemas y la guía de evaluación te ayuda a valorar cada respuesta. Para generar los materiales, usa una computadora con Python.
 
 [Guía de uso y hoja de ruta](https://inematds.github.io/projeto-claude-bem-montado/guia/es/) · [Construir desde cero](PLAYBOOK.es.md)
 

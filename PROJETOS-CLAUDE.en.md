@@ -15,7 +15,7 @@ Use instructions for standing rules, knowledge files for information that needs 
 
 Start with two independent tasks and just one approved document. Use a fictional scenario. For the kit examples, keep practice copies containing archived or draft policies outside the Project you’re working in.
 
-After checking that both deliverables apply to your task, paste the contents of `07-pedido-coordenador.md` into the main chat. Check the dashboard to see whether each task produced its own result, which sources it used, and what is still waiting for a decision. Compare the two results before reusing them. In a classic Project, complete the two parts in separate chats and compare the results yourself if that’s your workflow.
+After checking that both deliverables apply to your task, paste only the quoted block from `07-pedido-coordenador.md` into the main chat. Check the dashboard to see whether each task produced its own result, which sources it used, and what is still waiting for a decision. Compare the two results before reusing them. In a classic Project, complete the two parts in separate chats and compare the results yourself if that’s your workflow.
 
 Each active thread and the coordinating chat count toward your Claude usage limit. Running several at once tends to reach the limit sooner. In the beta, you can choose separate models for the coordinator and for new threads, and view usage by thread in settings. Start manually and check usage before increasing the number of tasks or scheduling them.
 

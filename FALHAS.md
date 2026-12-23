@@ -1,1 +1,2 @@
+| 2026-12-23 | Guia pressupunha saber abrir a IA local e traduções do pedido ainda solicitavam português | indicar a instalação oficial, corrigir o idioma copiável e testar as três páginas | prompt |
 | 2026-12-22 | Playbook exigia clone e bancada não identificava a versão medida nem todos os ajustes | extrair o ZIP em pasta vazia, preservar a instrução da rodada e publicar o diff das adaptações no relatório local | prompt |

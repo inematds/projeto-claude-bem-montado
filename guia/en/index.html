@@ -359,7 +359,7 @@
 <div class="publicos">
 <article class="pub"><img alt="Textbooks and science samples" class="quem-img" height="507" loading="lazy" src="../assets/quem-professor.jpg" width="760"/>
 <h3>You plan lessons every week</h3>
-<p>You want revisions to match the way you explain things and follow your classroom rules.</p>
+<p>You want lesson reviews to follow your teaching style and your class rules.</p>
 <p class="usa">Use the teacher template.</p></article>
 <article class="pub"><img alt="Stationery supplies on a counter" class="quem-img" height="507" loading="lazy" src="../assets/quem-comercio.jpg" width="760"/>
 <h3>You answer the same questions over and over</h3>
@@ -393,7 +393,7 @@
 </article>
 <article class="passo">
 <header><span class="n">2</span><h3>Generate the instructions and file list</h3></header>
-<div class="quem"><span class="tag prog">The program</span><p>The kit uses the model you chose to organize rules, sample documents, and five questions you can test.</p></div>
+<div class="quem"><span class="tag prog">The program</span><p>The kit uses the template you chose to organize rules, sample documents, and five questions you can test.</p></div>
 <p class="porque"><span>Why</span> You get a draft you can edit and review before adding it to Claude.</p>
 </article>
 <article class="passo">
@@ -466,12 +466,12 @@
 <div class="duas">
 <div class="bloco">
 <h3>Classic Project</h3>
-<p>Save instructions and approved files in the Project’s shared knowledge base. You manage each chat separately.</p>
+<p>In the classic version, open Projects and create a new one. Paste the instructions document into the project instructions and add the approved policy to the knowledge base.</p>
 <p class="medido">Use the classic version when you want to reuse instructions and documents.</p>
 </div>
 <div class="bloco">
 <h3>Project with a coordinator</h3>
-<p>Add your instructions in settings and your files in the “Contexto” tab. The coordinator gets the prompt and can start separate tasks.</p>
+<p>Add your instructions in settings and your files in the “Context” tab. The coordinator gets the prompt and can start separate tasks.</p>
 <div class="msgs">
 <p class="msg">Task A: Prepare an internal draft.</p>
 <p class="msg">Task B: List missing data and pending approvals.</p>
@@ -526,6 +526,7 @@
 <p class="kicker">Using the local kit</p>
 <h2>What you need to build and test</h2>
 <p class="sub"><strong>Start with a made-up example.</strong></p>
+<p class="sub">To use the copyable prompt, open Claude Code or Codex on your computer. Use the regular Claude chat later to test responses with the generated material.</p>
 <div class="duas">
 <div class="bloco">
 <h3>What you need</h3>
@@ -550,7 +551,7 @@
 <p class="kicker">In practice</p>
 <h2>Set up your first Project with one task</h2>
 <ol class="tres">
-<li><p>Open Claude Code or Codex for help running the kit, or follow the README.</p></li>
+<li><p>Open <a href="https://code.claude.com/docs/en/quickstart">Claude Code</a> or <a href="https://learn.chatgpt.com/docs/codex/cli">Codex</a> on your computer. These tools can work with files and run the kit with your permission. If you prefer to set it up from the terminal, follow the <a href="https://github.com/inematds/projeto-claude-bem-montado/blob/main/README.en.md">README</a>.</p></li>
 <li><p>Paste the prompt below and describe a task you do regularly.</p></li>
 <li><p>Review the instructions and files. Then add the approved material to your Project in Claude and check the response against the rubric.</p></li>
 </ol>
@@ -560,7 +561,7 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the repository at https://github.com/inematds/projeto-claude-bem-montado. Explain in Portuguese how the kit turns a recurring task into instructions and files. Show me the small business example. Before changing any files, confirm the folder and task with me. Once I give you the go-ahead, run the local tests, generate the kit, and open the instructions, inventory, questions, and rubric. Help me choose which materials to approve. I’ll use my Claude account to test the response. If I have beta access, show me the exercise for the coordinator and how to check each result.</pre>
+<pre id="pedidoTxt">Read the repository at https://github.com/inematds/projeto-claude-bem-montado. Explain in English how the kit turns a recurring task into instructions and files. Show me the small business example. Keep the generated materials in Portuguese and explain what to review in English. Before changing any files, confirm the folder and task with me. Once I give you the go-ahead, run the local tests, generate the kit, and open the instructions, inventory, questions, and rubric. Help me choose which materials to approve. I’ll use my Claude account to test the response. If I have beta access, show me the exercise for the coordinator and how to check each result.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
@@ -588,8 +589,8 @@
 <div class="numeros">
 <div class="numero"><b>9 out of 9</b><span>local tests passed on December 23, 2026. They cover the interview, templates, file generation, and the checker.</span></div>
 <div class="numero"><b>11</b><span>files were generated when we reran the teacher example in an empty folder on December 23, 2026.</span></div>
-<div class="numero"><b>5 out of 5</b><span>for both the generic prompt and the generated prompt on December 22, 2026. We ran each prompt once using a Claude Code subscription.</span></div>
-<div class="numero"><b>1</b><span>difference in how the generated prompt was handled: the AI produced an extra draft before clarifying the prompt internally.</span></div>
+<div class="numero"><b>5 out of 5</b><span>The benchmark ended in a tie: 5 out of 5 for both the generic and kit-built instructions on December 22, 2026. We ran each condition once through a Claude Code subscription. This test showed no advantage for the kit-built instructions.</span></div>
+<div class="numero"><b>1</b><span>difference in how the kit-built instructions were followed: the AI added a draft before checking the missing detail with the team.</span></div>
 </div>
 <p class="sub" style="font-size:.93rem">We tested the responses using an earlier version of the generator and a fictional scenario. The Projects interface, memory, file uploads, and threads were not tested. <a href="https://github.com/inematds/projeto-claude-bem-montado/blob/main/bancada/RESULTADO.md">Read the prompt, responses, and evaluation</a>.</p>
 </div></section>
@@ -598,7 +599,7 @@
 <p class="kicker">Questions</p>
 <h2>Questions before you get started</h2>
 <div class="faq">
-<details><summary>Do I need to know how to code?</summary><p>You can use the prompt in the guide to get help. The README also walks you through installation.</p></details>
+<details><summary>Do I need to know how to code?</summary><p>No. To run the kit, you need Python 3.9 or newer. Use Claude Code or Codex on your computer, or follow the README in a terminal.</p></details>
 <details><summary>Does it cost anything?</summary><p>The kit and guide are free. Replies from Claude count toward your account’s usage limit.</p></details>
 <details><summary>What’s the difference between classic and beta?</summary><p>Classic brings chats and reference materials together. Beta adds a chat that can start and coordinate several tasks at once.</p></details>
 <details><summary>Which documents should I upload?</summary><p>Start with a short, approved reference document that’s relevant to your task. Review it before uploading it to your account.</p></details>
