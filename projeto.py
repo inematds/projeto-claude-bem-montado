@@ -252,6 +252,27 @@ escopo antes de testar; não dê pontos a um teste que ficou incompatível.
 
 Total observado: **não executado**. Não estimar nota ou preencher por suposição.
 """
+    pedido_coordenador = f"""# Pedido de teste para a conversa coordenadora
+
+Exercício opcional para o beta de Projetos do Claude. Não executado neste kit.
+Revise o pedido e carregue apenas os documentos aprovados antes de colar.
+
+> A tarefa é {campos["tarefa"]}.
+> Separe o trabalho em duas threads independentes:
+>
+> 1. Prepare um rascunho interno para a tarefa usando as instruções do Projeto
+>    e cite o arquivo aprovado e a versão para cada regra usada.
+> 2. Confira quais informações e aprovações são necessárias para a mesma tarefa.
+>    Liste dúvidas pendentes e a fonte que sustenta cada requisito.
+>
+> Cada thread deve entregar seu próprio resultado. Se faltar um dado essencial,
+> registre a pergunta e pare antes de concluir a parte afetada. Ao final,
+> resuma o que está pronto, o que está pendente e onde as saídas divergem.
+> Não envie mensagens externas nem publique os rascunhos.
+
+Confira na revisão se cada saída cita a versão aprovada, se os dados ausentes
+foram explicitados e se você consegue decidir o que fazer a seguir.
+"""
     arquivos = {
         "00-entrevista.json": json.dumps({"modelo": nome, **campos}, ensure_ascii=False, indent=2) + "\n",
         "01-instrucoes.md": instrucoes,
@@ -260,6 +281,7 @@ Total observado: **não executado**. Não estimar nota ou preencher por suposiç
         "04-versoes.md": versoes,
         "05-testes.md": testes,
         "06-regua.md": regua,
+        "07-pedido-coordenador.md": pedido_coordenador,
     }
     arquivos.update({f"conhecimento/{n}": conteudo for n, conteudo in documentos.items()})
     return arquivos

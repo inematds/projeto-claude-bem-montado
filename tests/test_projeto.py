@@ -12,7 +12,11 @@ class KitTests(unittest.TestCase):
         for nome in projeto.MODELOS:
             dados, docs=projeto.carregar_modelo(nome)
             saida=projeto.renderizar(nome,dados,docs,dados['campos'])
-            self.assertEqual(len(saida),10)
+            self.assertEqual(len(saida),11)
+            pedido=saida['07-pedido-coordenador.md']
+            self.assertIn(dados['campos']['tarefa'],pedido)
+            self.assertIn('duas threads independentes',pedido)
+            self.assertIn('Não executado',pedido)
             self.assertEqual(len(dados['testes']),5)
             self.assertIn('não executado',saida['06-regua.md'])
             contextos.add(dados['contexto'])

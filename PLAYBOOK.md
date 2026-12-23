@@ -17,13 +17,10 @@ bancada/         pedido, instruções, respostas observadas e régua
 
 ## 1. Materialize os componentes
 
-🧠 Localize o pacote entregue, `projeto-claude-bem-montado.zip`. No exemplo abaixo,
-troque `/caminho/do/pacote` pelo diretório onde está o ZIP. O destino é uma pasta
-nova no diretório atual. Se já houver uma cópia ali, escolha outro destino.
+🧠 Em uma pasta vazia, obtenha o repositório e abra o kit como abaixo.
 
 ```sh
-mkdir projeto-claude-bem-montado &&
-python3 -m zipfile -e /caminho/do/pacote/projeto-claude-bem-montado.zip projeto-claude-bem-montado &&
+git clone https://github.com/inematds/projeto-claude-bem-montado.git &&
 cd projeto-claude-bem-montado &&
 python3 projeto.py --ajuda
 ```
@@ -44,7 +41,7 @@ python3 projeto.py gerar --modelo professor --sem-entrevista \
   --tom 'Didático e breve' --nunca-fazer 'Inventar notas' --saida saidas/professor
 ```
 
-Confira os dez arquivos gerados. Abra `01-instrucoes.md`, `02-conhecimento.md` e `05-testes.md` para verificar as regras, o inventário e os cinco casos.
+Confira os onze arquivos gerados. Abra `01-instrucoes.md`, `02-conhecimento.md` e `05-testes.md` para verificar as regras, o inventário e os cinco casos.
 
 ## 3. Confira instruções e casos
 
@@ -60,5 +57,7 @@ A instrução de exemplo sai sem alertas de estrutura e os testes terminam em `O
 ## 4. Use e adapte o resultado
 
 🧠 No Claude, insira a instrução e os arquivos aprovados em um projeto de teste. Rode cada pergunta em `05-testes.md` e registre a evidência em `06-regua.md`. Consulte [a bancada medida](bancada/RESULTADO.md) para ver como documentar uma comparação. A comparação foi medida com Claude Code pela assinatura.
+
+Consulte [o guia de uso no Claude](PROJETOS-CLAUDE.md) para configurar o clássico ou o beta. No beta, a CLI também entrega `07-pedido-coordenador.md`, um exercício com duas entregas e revisão humana. A interface do beta não foi testada.
 
 O kit só roda quando você chama a CLI. Os arquivos gerados permanecem na pasta escolhida. Se a pasta já existe, use outra. Se o conferidor não identificar um exemplo escrito em prosa, rotule a entrada e a resposta para que ele consiga localizar os dois elementos.

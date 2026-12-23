@@ -1,23 +1,21 @@
-# Projeto Claude Bem Montado — kit local
+# Projeto Claude Bem Montado
 
 Python 3.9 ou superior, somente biblioteca padrão. O gerador e o conferidor rodam localmente, sem dependências além do Python. “Modelo” significa um conjunto editável de documentos fictícios.
 
 [Construir do zero](PLAYBOOK.md) · [Bancada de 22/12/2026](bancada/RESULTADO.md)
 
-## Obter o kit local
+## Instalação técnica
 
-Abra o terminal na pasta em que recebeu o arquivo `projeto-claude-bem-montado.zip`.
-O ZIP contém o código, os modelos, o playbook e os testes. Em Linux, extraia e abra
-o kit com estes comandos:
+Em uma pasta vazia, faça o download com Git e confira a entrada da CLI.
 
 ```sh
-python3 -m zipfile -e projeto-claude-bem-montado.zip projeto-claude-bem-montado
+git clone https://github.com/inematds/projeto-claude-bem-montado.git
 cd projeto-claude-bem-montado
 python3 projeto.py --ajuda
 ```
 
-A ajuda deve mostrar os comandos `gerar` e `conferir`. Se você recebeu a pasta
-já extraída, abra o terminal nela e rode só o comando de ajuda.
+A ajuda deve mostrar os comandos `gerar` e `conferir`. Se você já tem a pasta do
+repositório, abra o terminal nela e inicie pelo comando de ajuda.
 
 ## O processo, do início ao fim
 
@@ -28,6 +26,7 @@ já extraída, abra o terminal nela e rode só o comando de ajuda.
 5. ⚙️ Script: verifique o kit com `python3 -m unittest discover -s tests -v`. Inclui testes unitários e subprocessos reais da CLI, sem IA.
 6. 🧠 Você: cole o conteúdo de `01-instrucoes.md` nas instruções do seu Projeto no Claude e suba os arquivos aprovados de `conhecimento/`. O inventário e a régua são para sua revisão local.
 7. 🧠 Você: consulte `cat saidas/primeiro/05-testes.md` e `cat saidas/primeiro/06-regua.md`. Rode os casos em um projeto de teste e anote o que observou. Use a cópia arquivada e o rascunho apenas no exercício de conflito, fora do projeto de trabalho.
+8. 🧠 Você: se o beta aparecer na sua conta, leia `PROJETOS-CLAUDE.md`, revise o resultado de `cat saidas/primeiro/07-pedido-coordenador.md` e use-o como exercício manual.
 
 ## Execução reproduzível
 
@@ -53,6 +52,7 @@ Mesmos modelos, campos e código produzem os mesmos bytes em outra pasta. A saí
 - `04-versoes.md`: seleção da versão aprovada e tratamento de ambiguidades.
 - `05-testes.md`: cinco perguntas com expectativas distintas e observações pendentes.
 - `06-regua.md`: critérios binários por caso e aprovação do conjunto.
+- `07-pedido-coordenador.md`: exercício opcional de duas threads para o beta.
 - `conhecimento/`: três versões fictícias por modelo, arquivada, aprovada e rascunho.
 
 Edite os bancos em `modelos/<identificador>/modelo.json` e nos Markdown adjacentes. No pequeno comércio a política já é aprovada: se faltar canal ou motivo, peça à equipe apenas o dado que falta. Só confirme a data validada e use os dados mínimos. O rascunho posterior não substitui a política aprovada.
@@ -75,3 +75,10 @@ Códigos de saída: 0 = geração concluída ou conferência sem alertas; 1 = al
 ## Trilha local
 
 A trilha percorre entrevista, revisão dos documentos, conferência e teste em um Projeto. O playbook mostra a montagem local a partir de uma pasta vazia. O kit contém o gerador, o conferidor e os bancos editáveis. O guia HTML PT/EN/ES está pendente.
+
+## Baseado na documentação do Claude
+
+[Projetos clássicos e beta](https://support.claude.com/en/articles/9517075-what-are-projects) e
+[Projetos com coordenador](https://code.claude.com/docs/en/claude-projects),
+consultados em 23/12/2026. Veja [como aplicar no clássico ou no beta](PROJETOS-CLAUDE.md).
+A interface de Projetos não foi testada nesta máquina.
