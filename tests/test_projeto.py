@@ -55,6 +55,8 @@ class CLITests(unittest.TestCase):
         destino=self.pasta/'a'
         r=self.cli('gerar','--saida',str(destino),entrada='professor\nProfessor\n::\nPreparar revisão\nCom exercícios\n.\nDidático\nInventar notas\n')
         self.assertEqual(r.returncode,0,r.stderr)
+        self.assertIn('> Preparar revisão\n> Com exercícios',
+                      (destino/'07-pedido-coordenador.md').read_text())
         dados=json.loads((destino/'00-entrevista.json').read_text())
         args=['gerar','--sem-entrevista','--modelo',dados.pop('modelo'),'--saida',str(self.pasta/'b')]
         for k,v in dados.items(): args.extend(['--'+k.replace('_','-'),v])

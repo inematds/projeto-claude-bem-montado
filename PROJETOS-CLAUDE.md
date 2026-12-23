@@ -15,7 +15,7 @@ Use instruções para regras permanentes, arquivos de conhecimento para informa�
 
 Comece com dois trabalhos independentes e apenas um documento aprovado. Use um cenário fictício. Para os exemplos do kit, mantenha fora do Projeto de trabalho as cópias de treino com políticas arquivadas ou em rascunho.
 
-Cole o conteúdo de `07-pedido-coordenador.md` na conversa principal, depois de revisar se as duas entregas se aplicam à sua tarefa. Verifique no painel se cada trabalho tem resultado próprio, quais fontes foram usadas e o que ficou esperando uma decisão. Compare os dois resultados antes de reutilizá-los. No clássico, faça as duas partes em conversas separadas e a comparação por conta própria, se esse for o seu fluxo.
+Cole apenas o bloco de citação de `07-pedido-coordenador.md` na conversa principal, depois de revisar se as duas entregas se aplicam à sua tarefa. Verifique no painel se cada trabalho tem resultado próprio, quais fontes foram usadas e o que ficou esperando uma decisão. Compare os dois resultados antes de reutilizá-los. No clássico, faça as duas partes em conversas separadas e a comparação por conta própria, se esse for o seu fluxo.
 
 Cada thread ativa e a conversa coordenadora usam a cota do Claude. Rodar várias ao mesmo tempo tende a atingir o limite mais cedo. O beta permite escolher separadamente o modelo do coordenador e o das novas threads, além de mostrar uso por thread nas configurações. Comece manualmente e consulte o uso antes de aumentar o número de trabalhos ou agendar tarefas.
 

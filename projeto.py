@@ -252,12 +252,15 @@ escopo antes de testar; não dê pontos a um teste que ficou incompatível.
 
 Total observado: **não executado**. Não estimar nota ou preencher por suposição.
 """
+    tarefa_citada = "\n".join("> " + linha for linha in campos["tarefa"].splitlines())
     pedido_coordenador = f"""# Pedido de teste para a conversa coordenadora
 
 Exercício opcional para o beta de Projetos do Claude. Não executado neste kit.
 Revise o pedido e carregue apenas os documentos aprovados antes de colar.
 
-> A tarefa é {campos["tarefa"]}.
+> Minha tarefa é:
+{tarefa_citada}
+>
 > Separe o trabalho em duas threads independentes:
 >
 > 1. Prepare um rascunho interno para a tarefa usando as instruções do Projeto

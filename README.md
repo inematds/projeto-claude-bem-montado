@@ -1,5 +1,21 @@
 # Projeto Claude Bem Montado
 
+[![Projeto Claude Bem Montado](guia/assets/banner.jpg)](https://inematds.github.io/projeto-claude-bem-montado/guia/)
+
+**[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
+
+## O que é
+
+Você quer começar um pedido sem digitar o mesmo contexto toda vez. O Projeto Bem Montado é um kit para quem repete tarefas no Claude. Você responde a uma entrevista, recebe instruções editáveis e decide quais documentos o Claude vai consultar. O conferidor destaca indícios de problemas, e a régua ajuda você a julgar cada resposta. Para gerar os materiais, use um computador com Python.
+
+[Guia de uso e roadmap](https://inematds.github.io/projeto-claude-bem-montado/guia/) · [Construir do zero](PLAYBOOK.md)
+
+### Pedido para começar
+
+> Leia o repositório https://github.com/inematds/projeto-claude-bem-montado. Explique em português como o kit transforma uma tarefa recorrente em instruções e arquivos. Mostre o exemplo de pequeno comércio. Antes de mudar arquivos, confirme comigo a pasta e a tarefa. Com meu OK, rode os testes locais, gere o kit e abra as instruções, o inventário, as perguntas e a régua. Ajude-me a escolher o material aprovado. Eu vou usar minha conta do Claude para testar a resposta. Se eu tiver acesso ao beta, mostre o exercício para o coordenador e como vou conferir cada resultado.
+
+---
+
 Python 3.9 ou superior, somente biblioteca padrão. O gerador e o conferidor rodam localmente, sem dependências além do Python. “Modelo” significa um conjunto editável de documentos fictícios.
 
 [Construir do zero](PLAYBOOK.md) · [Bancada de 22/12/2026](bancada/RESULTADO.md)
@@ -74,7 +90,7 @@ Códigos de saída: 0 = geração concluída ou conferência sem alertas; 1 = al
 
 ## Trilha local
 
-A trilha percorre entrevista, revisão dos documentos, conferência e teste em um Projeto. O playbook mostra a montagem local a partir de uma pasta vazia. O kit contém o gerador, o conferidor e os bancos editáveis. O guia HTML PT/EN/ES está pendente.
+A trilha percorre entrevista, revisão dos documentos, conferência e teste em um Projeto. O playbook mostra a montagem local a partir de uma pasta vazia. O kit contém o gerador, o conferidor e os bancos editáveis. O guia HTML oferece a trilha em português, inglês e espanhol. A interface do kit e os arquivos gerados estão em português.
 
 ## Baseado na documentação do Claude
 
