@@ -20,6 +20,27 @@ Python 3.9 o superior, solo con la biblioteca estándar. El generador y el verif
 
 [Construir desde cero](PLAYBOOK.es.md) · [Banco de pruebas del 22/12/2026](bancada/RESULTADO.md)
 
+## Qué incluye el kit
+
+Este kit te ayuda a armar un Proyecto en Claude sin repetir el contexto en cada pedido y a revisar lo que preparaste; la entrevista, los modelos y los archivos generados están en portugués. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Entrevista que genera el kit](projeto.py)**: pregunta en portugués por tu profesión, tu tarea, el tono y los límites, y crea una carpeta con instrucciones y documentos en portugués para editar.
+- **[Verificador de instrucciones](projeto.py)**: cuenta los caracteres, señala la misma acción con “Sempre” y “Nunca” y avisa si no encuentra un ejemplo con “Entrada:” y “Resposta:”.
+- **[Modelo para docentes](modelos/professor/modelo.json)**: trae, en portugués, un caso ficticio de revisión de una clase, con reglas, un ejemplo y cinco preguntas de prueba con la respuesta esperada.
+- **[Modelo para pequeños comercios](modelos/pequeno-comercio/modelo.json)**: trae, en portugués, una papelería ficticia que prepara respuestas de atención al cliente, con reglas, un ejemplo y cinco preguntas de prueba.
+- **[Modelo para creadores de contenido](modelos/criador-conteudo/modelo.json)**: trae, en portugués, un canal ficticio de jardinería que redacta borradores de publicaciones, con reglas, un ejemplo y cinco preguntas de prueba.
+- **[Documentos en tres versiones](modelos/pequeno-comercio/politica-v2.md)**: muestran, en portugués, una regla archivada, una aprobada y un borrador, para probar si Claude usa la versión correcta.
+- **[Guía de evaluación y pedido para la versión beta](projeto.py)**: vienen en portugués con el kit generado: una tabla para calificar las respuestas y un ejercicio con dos tareas separadas.
+
+**Qué más incluye**
+
+- **[Orientación para la versión clásica y la beta](PROJETOS-CLAUDE.es.md)**: explica dónde poner las instrucciones y los documentos en cada tipo de Proyecto, con base en la documentación oficial.
+- **[Playbook de armado](PLAYBOOK.es.md)**: muestra el paso a paso, desde la carpeta vacía hasta el primer kit generado, verificado y listo para probar en Claude.
+- **[Comparación ya hecha (en portugués)](bancada/RESULTADO.md)**: muestra una prueba entre una instrucción genérica y una armada con el kit, con las respuestas completas, la guía de evaluación y el resultado: empate.
+- **[Pruebas del programa](tests/test_projeto.py)**: verifican en tu computadora si la entrevista, la generación de los archivos y el verificador funcionan, sin usar IA.
+
 ## Instalación técnica
 
 Desde una carpeta vacía, descarga el repositorio con Git y comprueba el comando de ayuda de la CLI.

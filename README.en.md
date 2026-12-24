@@ -20,6 +20,27 @@ Requires Python 3.9 or later. The generator and checker run locally and use only
 
 [Build from scratch](PLAYBOOK.en.md) · [Test results from 22/12/2026](bancada/RESULTADO.md)
 
+## What’s in the kit
+
+This kit helps you set up a Project in Claude without repeating the background in every request and check what you prepared; the interview, templates, and generated files are in Portuguese. Here’s what you get:
+
+**The main pieces**
+
+- **[Interview that generates the kit](projeto.py)**: asks in Portuguese about your profession, task, tone, and limits, then creates a folder with instructions and documents in Portuguese for you to edit.
+- **[Instructions checker](projeto.py)**: counts characters, flags the same action marked with both “Sempre” and “Nunca,” and warns you if it can't find an example with “Entrada:” and “Resposta:”.
+- **[Template for teachers](modelos/professor/modelo.json)**: gives you, in Portuguese, a fictional lesson review case with rules, an example, and five test questions with expected answers.
+- **[Template for small businesses](modelos/pequeno-comercio/modelo.json)**: gives you, in Portuguese, a fictional stationery store that drafts customer service replies, with rules, an example, and five test questions.
+- **[Template for content creators](modelos/criador-conteudo/modelo.json)**: gives you, in Portuguese, a fictional gardening channel that drafts posts, with rules, an example, and five test questions.
+- **[Documents in three versions](modelos/pequeno-comercio/politica-v2.md)**: show, in Portuguese, an archived rule, an approved one, and a draft, so you can test whether Claude uses the right version.
+- **[Rubric and beta prompt](projeto.py)**: come in Portuguese with the generated kit: a table for scoring responses and an exercise with two separate tasks.
+
+**What else is included**
+
+- **[Guidance for classic and beta](PROJETOS-CLAUDE.en.md)**: explains where to put instructions and documents in each type of Project, based on the official documentation.
+- **[Setup playbook](PLAYBOOK.en.md)**: walks you step by step from an empty folder to your first kit, generated, checked, and ready to test in Claude.
+- **[A completed comparison (in Portuguese)](bancada/RESULTADO.md)**: shows a test between generic instructions and ones built with the kit, with full responses, the rubric, and the result: a tie.
+- **[Program tests](tests/test_projeto.py)**: check on your computer that the interview, file generation, and checker work, without using AI.
+
 ## Installation
 
 In an empty folder, clone the repository with Git and check the CLI help.

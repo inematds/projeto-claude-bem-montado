@@ -20,6 +20,27 @@ Python 3.9 ou superior, somente biblioteca padrão. O gerador e o conferidor rod
 
 [Construir do zero](PLAYBOOK.md) · [Bancada de 22/12/2026](bancada/RESULTADO.md)
 
+## O que vem no kit
+
+Este kit serve para montar um Projeto no Claude sem repetir o contexto a cada pedido e conferir o que você preparou; entrevista, modelos e arquivos gerados são em português. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Entrevista que gera o kit](projeto.py)**: pergunta em português profissão, tarefa, tom e limites, e cria uma pasta com instruções e documentos em português para editar.
+- **[Conferidor de instruções](projeto.py)**: conta caracteres, aponta a mesma ação com “Sempre” e “Nunca” e avisa se não achar exemplo com “Entrada:” e “Resposta:”.
+- **[Modelo para professor](modelos/professor/modelo.json)**: traz, em português, um caso fictício de revisão de aula, com regras, exemplo e cinco perguntas de teste com resposta esperada.
+- **[Modelo para pequeno comércio](modelos/pequeno-comercio/modelo.json)**: traz, em português, uma papelaria fictícia que prepara respostas de atendimento, com regras, exemplo e cinco perguntas de teste.
+- **[Modelo para criador de conteúdo](modelos/criador-conteudo/modelo.json)**: traz, em português, um canal fictício de jardinagem que rascunha posts, com regras, exemplo e cinco perguntas de teste.
+- **[Documentos em três versões](modelos/pequeno-comercio/politica-v2.md)**: mostram, em português, uma regra arquivada, uma aprovada e um rascunho, para testar se o Claude usa a versão certa.
+- **[Régua e pedido para o beta](projeto.py)**: saem em português com o kit gerado: uma tabela para dar nota às respostas e um exercício com duas tarefas separadas.
+
+**O que vem junto**
+
+- **[Orientação para clássico e beta](PROJETOS-CLAUDE.md)**: explica onde colocar instruções e documentos em cada tipo de Projeto, com base na documentação oficial.
+- **[Playbook de montagem](PLAYBOOK.md)**: mostra o passo a passo, da pasta vazia ao primeiro kit gerado, conferido e pronto para testar no Claude.
+- **[Comparação já feita](bancada/RESULTADO.md)**: mostra um teste entre instrução genérica e montada, com respostas completas, régua e o resultado: empate.
+- **[Testes do programa](tests/test_projeto.py)**: conferem no seu computador se a entrevista, a geração dos arquivos e o conferidor funcionam, sem usar IA.
+
 ## Instalação técnica
 
 Em uma pasta vazia, faça o download com Git e confira a entrada da CLI.
