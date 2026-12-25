@@ -20,6 +20,13 @@ Requires Python 3.9 or later. The generator and checker run locally and use only
 
 [Build from scratch](PLAYBOOK.en.md) · [Test results from 22/12/2026](bancada/RESULTADO.md)
 
+## How much it costs
+
+The guide and the kit are free, and generating and checking the files on your computer doesn't use any AI. To test in Claude, you use your account's limit. The classic Project works on the free plan. The beta depends on your account and plan: check the price on the official site.
+
+- **🧠 AI:** Claude answers the test questions and handles your tasks. Each response uses your plan's limit. If an assistant in the terminal builds the kit, that uses it too.
+- **⚙️ Software, no AI:** The interview, file creation, the checker, and the program's tests run on Python on your computer, without using any AI.
+
 ## What’s in the kit
 
 This kit helps you set up a Project in Claude without repeating the background in every request and check what you prepared; the interview, templates, and generated files are in Portuguese. Here’s what you get:

@@ -20,6 +20,13 @@ Python 3.9 o superior, solo con la biblioteca estándar. El generador y el verif
 
 [Construir desde cero](PLAYBOOK.es.md) · [Banco de pruebas del 22/12/2026](bancada/RESULTADO.md)
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y generar y verificar los archivos en tu computadora no gasta IA. Para probar en Claude, usas el límite de tu cuenta. El Proyecto clásico funciona con el plan gratuito. El beta depende de la cuenta y del plan: consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Claude responde las preguntas de prueba y tus tareas. Cada respuesta gasta el límite de tu plan. Si un asistente en la terminal arma el kit, también gasta.
+- **⚙️ Programa, sin IA:** La entrevista, la creación de los archivos, el verificador y las pruebas del programa se ejecutan con Python en tu computadora, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a armar un Proyecto en Claude sin repetir el contexto en cada pedido y a revisar lo que preparaste; la entrevista, los modelos y los archivos generados están en portugués. Para eso, recibes lo siguiente:

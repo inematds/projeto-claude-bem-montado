@@ -20,6 +20,13 @@ Python 3.9 ou superior, somente biblioteca padrão. O gerador e o conferidor rod
 
 [Construir do zero](PLAYBOOK.md) · [Bancada de 22/12/2026](bancada/RESULTADO.md)
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e gerar e conferir os arquivos no seu computador não gasta IA. Para testar no Claude, você usa o limite da sua conta. O Projeto clássico funciona no plano gratuito. O beta depende da conta e do plano: confira o preço no site oficial.
+
+- **🧠 IA:** O Claude responde às perguntas de teste e às suas tarefas. Cada resposta gasta o limite do seu plano. Se um assistente no terminal montar o kit, ele também gasta.
+- **⚙️ Programa, sem IA:** A entrevista, a criação dos arquivos, o conferidor e os testes do programa rodam com Python no seu computador, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para montar um Projeto no Claude sem repetir o contexto a cada pedido e conferir o que você preparou; entrevista, modelos e arquivos gerados são em português. Para isso, você recebe:
